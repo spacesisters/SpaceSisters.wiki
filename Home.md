@@ -16,3 +16,5 @@ Step 6: Give all Platforms the "ground" layer.
 Step 7: Set the last block position in LevelMetaInf
 
 Step 8: Make sure to add a 'Death Zone' and add the "ArturDeathScript" to it. The 'Death Zone' is just a trigger collider underneath the stage to reset the players' positions if they fall off.
+
+Step 9: Give the room the tag "Room".
